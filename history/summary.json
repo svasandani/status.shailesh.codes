@@ -6,15 +6,15 @@
     "slug": "api-shailesh-codes",
     "status": "up",
     "uptime": "98.98%",
-    "uptimeDay": "99.50%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "98.83%",
-    "time": 970,
-    "timeDay": 6827,
-    "timeWeek": 2313,
-    "timeMonth": 1007,
-    "timeYear": 995,
+    "time": 969,
+    "timeDay": 6789,
+    "timeWeek": 2303,
+    "timeMonth": 1028,
+    "timeYear": 994,
     "dailyMinutesDown": {
       "2026-01-12": 20,
       "2026-01-19": 18,
@@ -92,8 +92,7 @@
       "2026-09-02": 22,
       "2026-09-16": 15,
       "2026-09-15": 113,
-      "2026-09-19": 112,
-      "2026-11-30": 7
+      "2026-09-19": 112
     }
   }
 ]
